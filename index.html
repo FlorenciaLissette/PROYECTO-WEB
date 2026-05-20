@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El – Alojamiento Turístico El Salvador</title>
+  <!-- fuentes de google, playfair para los titulos y jost para el cuerpo -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- estilos del sitio -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <span class="nav-logo">El <span>Salvador</span></span>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#habitaciones">Habitaciones</a></li>
+    <li><a href="#tarifas">Tarifas</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#formulario">Reservar</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section id="hero">
+
+  <div class="hero-pais">
+    <div class="bandera">
+      <span class="b1"></span>
+      <span class="b2"></span>
+      <span class="b3"></span>
+    </div>
+    <span class="hero-pais-texto">República de El Salvador</span>
+  </div>
+
+  <p class="hero-turismo">✦ &nbsp;Turismo &nbsp;·&nbsp; El Salvador &nbsp;·&nbsp; Centroamérica &nbsp;✦</p>
+
+  <h1>Vive  <span class="highlight">El salvador</span><br>del Pacífico</h1>
+
+  <p class="hero-tagline">
+    Playas de arena volcánica, volcanes majestuosos y la
+    <strong>hospitalidad salvadoreña</strong> te esperan.<br>
+    Tu descanso perfecto comienza aquí.
+  </p>
+
+  <div class="hero-btns">
+    <a href="#habitaciones" class="btn-primary">Ver Habitaciones</a>
+    <a href="#formulario" class="btn-outline">Reservar Ahora</a>
+  </div>
+
+  <div class="hero-chips">
+    <span class="chip">|||||||||||||||</span>
+    <span class="chip">|||||||||||||||</span>
+    <span class="chip">|||||||||||||||</span>
+    <span class="chip">|||||||||||||||</span>
+  </div>
+
+  <div class="hero-scroll"> ↓</div>
+</section>
+
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <div class="nosotros-img reveal">
+    <!-- IMAGEN 2 - foto de las instalaciones del hotel (seccion "Sobre Nosotros")
+         puede ser la fachada, la piscina, el jardin o alguna toma bonita del lugar
+         ideal que sea vertical o cuadrada, se muestra a 420px de alto -->
+    <img src="img/2.jpg" alt="Instalaciones Costa Azul">
+  </div>
+  <div class="nosotros-texto reveal">
+    <p class="section-label">Sobre Nosotros</p>
+    <h2 class="section-title">Un refugio frente al Pacífico salvadoreño</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Somos un alojamiento turístico familiar ubicado frente al Océano Pacífico. Ofrecemos una experiencia única que combina el confort moderno con la riqueza cultural y natural de El Salvador.</p>
+    <p class="section-sub" style="margin-top:1rem;">Cada rincón fue pensado para que desconectes del mundo y te reconectes con lo esencial: el mar, el sol y la cálida gente salvadoreña.</p>
+    <div class="stats-row" style="margin-top:2rem;">
+      <div class="stat">
+        <strong>12+</strong>
+        <span>Años de experiencia</span>
+      </div>
+      <div class="stat">
+        <strong>5,000+</strong>
+        <span>Huéspedes felices</span>
+      </div>
+      <div class="stat">
+        <strong>4.9★</strong>
+        <span>Calificación promedio</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- HABITACIONES -->
+<section id="habitaciones">
+  <p class="section-label">Nuestras Habitaciones</p>
+  <h2 class="section-title">Espacios diseñados para el descanso</h2>
+  <div class="divider"></div>
+  <p class="section-sub">Desde acogedoras cabañas para parejas hasta amplias villas familiares con vista al mar.</p>
+
+  <div class="rooms-grid">
+
+    <div class="room-card reveal">
+      <div class="room-img">
+        <!-- IMAGEN 3 - foto de la Cabaña del Mar
+             poner una foto real de adentro o afuera de esta cabaña
+             se recorta a 220px de alto, mejor si es horizontal -->
+        <img src="img/3.jpg" alt="Cabaña del Mar">
+        <span class="room-badge">Estándar</span>
+      </div>
+      <div class="room-body">
+        <h3>Cabaña del Mar</h3>
+        <p>Cabaña individual con vista al jardín tropical, perfecta para viajeros solitarios o parejas.</p>
+        <div class="room-features">
+          <span class="feat">👤 1–2 personas</span>
+          <span class="feat">🛏 Cama Queen</span>
+          <span class="feat">📶 WiFi</span>
+          <span class="feat">❄️ A/C</span>
+        </div>
+        <div class="room-footer">
+          <div class="room-price">
+            <strong>$65</strong><span>/noche</span>
+          </div>
+          <a href="#formulario" class="btn-sm">Reservar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card reveal">
+      <div class="room-img">
+        <!-- IMAGEN 4 - foto de la Suite Vista al Mar
+             mostrar la cama king, la terraza o el jacuzzi si es posible
+             mismo tamaño que las otras: horizontal, minimo 600px ancho -->
+     <img src="img/4.jpg" alt="Suite Vista al Mar">
+
+        <span class="room-badge" style="background:var(--celeste); color:var(--azul-oscuro);">Popular</span>
+      </div>
+      <div class="room-body">
+        <h3>Suite Vista al Mar</h3>
+        <p>Amplia suite con terraza privada, jacuzzi exterior y vista panorámica al Océano Pacífico.</p>
+        <div class="room-features">
+          <span class="feat">👥 2–3 personas</span>
+          <span class="feat">🛏 Cama King</span>
+          <span class="feat">🛁 Jacuzzi</span>
+          <span class="feat">🍳 Desayuno</span>
+        </div>
+        <div class="room-footer">
+          <div class="room-price">
+            <strong>$120</strong><span>/noche</span>
+          </div>
+          <a href="#formulario" class="btn-sm">Reservar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card reveal">
+      <div class="room-img">
+        <!-- IMAGEN 5 - foto de la Villa Familiar
+             ideal mostrar el exterior con jardin y piscina, o la sala de estar
+             mismo formato horizontal que las otras habitaciones -->
+        <img src="img/5.jpg" alt="Villa Familiar">
+        <span class="room-badge" style="background:var(--azul-oscuro); color:#fff;">Premium</span>
+      </div>
+      <div class="room-body">
+        <h3>Villa Familiar</h3>
+        <p>Villa completa con 3 habitaciones, sala de estar, cocina equipada y jardín privado.</p>
+        <div class="room-features">
+          <span class="feat">👨‍👩‍👧‍👦 Hasta 8</span>
+          <span class="feat">🛏 3 Habitaciones</span>
+          <span class="feat">🏊 Piscina</span>
+          <span class="feat">🍳 Cocina</span>
+        </div>
+        <div class="room-footer">
+          <div class="room-price">
+            <strong>$220</strong><span>/noche</span>
+          </div>
+          <a href="#formulario" class="btn-sm">Reservar</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TARIFAS -->
+<section id="tarifas">
+  <p class="section-label">Planes & Tarifas</p>
+  <h2 class="section-title">Elige tu experiencia</h2>
+  <div class="divider"></div>
+  <p class="section-sub">Todos nuestros planes incluyen estacionamiento gratuito y atención personalizada 24/7.</p>
+
+  <div class="tarifas-grid">
+
+    <div class="tarifa-card reveal">
+      <h3>Escapada</h3>
+      <div class="precio">$65 <span>/noche</span></div>
+      <ul>
+        <li>Cabaña del Mar</li>
+        <li>WiFi de alta velocidad</li>
+        <li>Acceso a jardines</li>
+        <li>Estacionamiento gratis</li>
+        <li>Recepción 24/7</li>
+      </ul>
+      <a href="#formulario" class="btn-primary" style="width:100%; display:block; text-align:center;">Reservar</a>
+    </div>
+
+    <div class="tarifa-card popular reveal">
+      <span class="popular-badge">⭐ Más Popular</span>
+      <h3>Experiencia</h3>
+      <div class="precio">$120 <span>/noche</span></div>
+      <ul>
+        <li>Suite Vista al Mar</li>
+        <li>Desayuno incluido</li>
+        <li>Tour guiado (2h)</li>
+        <li>Jacuzzi privado</li>
+        <li>Traslado aeropuerto</li>
+      </ul>
+      <a href="#formulario" class="btn-primary" style="width:100%; display:block; text-align:center;">Reservar</a>
+    </div>
+
+    <div class="tarifa-card reveal">
+      <h3>Familiar</h3>
+      <div class="precio">$220 <span>/noche</span></div>
+      <ul>
+        <li>Villa completa (8 pax)</li>
+        <li>Desayunos y cenas</li>
+        <li>Piscina privada</li>
+        <li>Tours familiares</li>
+        <li>Mayordomo asignado</li>
+      </ul>
+      <a href="#formulario" class="btn-primary" style="width:100%; display:block; text-align:center;">Reservar</a>
+    </div>
+
+    <div class="tarifa-card reveal">
+      <h3>Temporada Alta</h3>
+      <div class="precio">+20% <span>recargo</span></div>
+      <ul>
+        <li>Dic 15 – Ene 5</li>
+        <li>Semana Santa</li>
+        <li>Agostinas</li>
+        <li>Fines de semana largos</li>
+        <li>Consultar disponibilidad</li>
+      </ul>
+      <a href="#formulario" class="btn-outline" style="width:100%; display:block; text-align:center; padding:.85rem;">Consultar</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <p class="section-label">Lo que Ofrecemos</p>
+  <h2 class="section-title">Servicios incluidos y adicionales</h2>
+  <div class="divider"></div>
+
+  <div class="servicios-grid">
+    <div class="servicio-item reveal">
+      <div class="servicio-icon">🌊</div>
+      <h4>Playa Privada</h4>
+      <p>Acceso exclusivo a nuestra playa con arena volcánica negra del Pacífico salvadoreño.</p>
+    </div>
+    <div class="servicio-item reveal">
+      <div class="servicio-icon">🍽️</div>
+      <h4>Restaurante Típico</h4>
+      <p>Cocina salvadoreña auténtica: pupusas, mariscos frescos y recetas tradicionales.</p>
+    </div>
+    <div class="servicio-item reveal">
+      <div class="servicio-icon">🏊</div>
+      <h4>Piscina Infinity</h4>
+      <p>Piscina con vista al océano, abierta todo el día con servicio de bar y hamacas.</p>
+    </div>
+    <div class="servicio-item reveal">
+      <div class="servicio-icon">🧖</div>
+      <h4>Spa & Bienestar</h4>
+      <p>Masajes relajantes y tratamientos con productos naturales volcánicos de la región.</p>
+    </div>
+    <div class="servicio-item reveal">
+      <div class="servicio-icon">🚗</div>
+      <h4>Traslados</h4>
+      <p>Transporte desde y hacia el Aeropuerto Internacional de El Salvador.</p>
+    </div>
+    <div class="servicio-item reveal">
+      <div class="servicio-icon">🏄</div>
+      <h4>Surf & Aventura</h4>
+      <p>Clases de surf en La Libertad y tours a los volcanes Santa Ana e Izalco.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- FORMULARIO DE RESERVA -->
+<section id="formulario">
+  <p class="section-label">Reservaciones</p>
+  <h2 class="section-title" style="text-align:center;">Reserva tu estadía</h2>
+  <div class="divider" style="margin: 1rem auto 2.5rem;"></div>
+
+  <div class="form-wrapper reveal">
+    <div class="form-grid">
+
+      <div class="form-group">
+        <label for="nombre">Nombre completo *</label>
+        <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo electrónico *</label>
+        <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" placeholder="+503 0000-0000">
+      </div>
+
+      <div class="form-group">
+        <label for="habitacion">Tipo de alojamiento *</label>
+        <select id="habitacion">
+          <option value="">— Seleccionar —</option>
+          <option value="cabana">Cabaña del Mar ($65/noche)</option>
+          <option value="suite">Suite Vista al Mar ($120/noche)</option>
+          <option value="villa">Villa Familiar ($220/noche)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="checkin">Fecha de llegada *</label>
+        <input type="date" id="checkin">
+      </div>
+
+      <div class="form-group">
+        <label for="checkout">Fecha de salida *</label>
+        <input type="date" id="checkout">
+      </div>
+
+      <div class="form-group">
+        <label for="adultos">N.° de adultos</label>
+        <select id="adultos">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+          <option>6+</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="ninos">N.° de niños</label>
+        <select id="ninos">
+          <option>0</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4+</option>
+        </select>
+      </div>
+
+      <div class="form-group full">
+        <label for="mensaje">Peticiones especiales o comentarios</label>
+        <textarea id="mensaje" placeholder="Dieta especial, celebración especial, arreglo de habitación..."></textarea>
+      </div>
+
+    </div>
+
+    <button class="btn-submit" onclick="enviarReserva()">Enviar Solicitud de Reserva</button>
+    <div id="form-msg">✅ ¡Gracias! Tu solicitud fue recibida. Te contactaremos en menos de 24 horas para confirmar tu reserva.</div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <span class="nav-logo">El <span>Salvador</span></span>
+      <p>Alojamiento turístico frente al Océano Pacífico en El Salvador. Donde el mar, la aventura y la hospitalidad salvadoreña crean recuerdos para toda la vida.</p>
+    </div>
+
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#tarifas">Tarifas</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#formulario">Reservar</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <ul>
+        <li><a href="#">📍 La Libertad, El Salvador</a></li>
+        <li><a href="tel:+50322220000">📞 +503 2222-0000</a></li>
+        <li><a href="mailto:info@costaazul.sv">✉️ info@costaazul.sv</a></li>
+        <li><a href="#">⏰ 24 horas / 7 días</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 El Salvador · Todos los derechos reservados</span>
+    
+    </div>
+  </div>
+</footer>
+
+<!-- script al final para que cargue despues del HTML -->
+<script src=script.js></script>
+
+</body>
+</html>
